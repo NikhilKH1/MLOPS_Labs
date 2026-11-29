@@ -1,0 +1,28 @@
+{
+  "accuracy": 0.9814814814814815,
+  "accuracy_drop": 0.0,
+  "batch": "normal",
+  "drifted_feature_share": 0.0,
+  "drifted_features": 0,
+  "macro_f1": 0.9813957809006505,
+  "mean_confidence": 0.927242355822332,
+  "missing_rate": 0.0,
+  "out_of_range_rate": 0.0,
+  "prediction_js_distance": 0.0,
+  "reasons": [
+    "All monitored metrics are within warning thresholds"
+  ],
+  "reference_accuracy": 0.9814814814814815,
+  "rows": 540,
+  "status": "PASS",
+  "thresholds": {
+    "fail_accuracy_drop": 0.12,
+    "fail_drift_share": 0.5,
+    "fail_prediction_js": 0.25,
+    "fail_quality_rate": 0.05,
+    "warning_accuracy_drop": 0.04,
+    "warning_drift_share": 0.15,
+    "warning_prediction_js": 0.1,
+    "warning_quality_rate": 0.01
+  }
+}

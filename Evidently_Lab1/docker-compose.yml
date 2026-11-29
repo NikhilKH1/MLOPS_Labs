@@ -1,0 +1,10 @@
+services:
+  monitor:
+    build: .
+    volumes:
+      - ./artifacts:/app/artifacts
+
+  tests:
+    build: .
+    command: python -m pytest -q
+
